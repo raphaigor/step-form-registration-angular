@@ -1,0 +1,13 @@
+<div class="input-wrapper">
+  <label [for]="name">{{ label }}</label>
+  <input
+    [id]="name"
+    [type]="currentInputType"
+    [placeholder]="placeholder"
+    [(ngModel)]="model"
+    [attr.maxLength]="maxLength"
+    (ngModelChange)="onInputChange($event)"
+    [class.input-error]="error"
+  />
+  <span class="text-error" *ngIf="error">{{ error }}</span>
+</div>

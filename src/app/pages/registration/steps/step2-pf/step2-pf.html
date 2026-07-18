@@ -1,0 +1,56 @@
+<app-input-field
+  label="Nome completo"
+  name="nome"
+  type="text"
+  [(ngModel)]="formData.nome"
+  [error]="errors()?.nome"
+/>
+
+<app-input-field
+  label="CPF"
+  name="cpf"
+  type="cpf"
+  [(ngModel)]="formData.cpf"
+  [error]="errors()?.cpf"
+/>
+
+<app-input-field
+  label="Data de nascimento"
+  name="dataNascimento"
+  type="date"
+  [(ngModel)]="formData.dataNascimento"
+  [error]="errors()?.dataNascimento"
+/>
+
+<div class="step-actions">
+  <app-base-button variant="outline" (click)="voltar()">Voltar</app-base-button>
+  <app-base-button variant="primary" (click)="continuar()">Continuar</app-base-button>
+</div>
+<app-input-field
+  label="Nome completo"
+  name="nome"
+  type="text"
+  [(ngModel)]="formData.nome"
+  [error]="errors()?.nome"
+/>
+
+<app-input-field
+  label="CPF"
+  name="cpf"
+  type="cpf"
+  [(ngModel)]="formData.cpf"
+  [error]="errors()?.cpf"
+/>
+
+<app-input-field
+  label="Data de nascimento"
+  name="dataNascimento"
+  type="date"
+  [(ngModel)]="formData.dataNascimento"
+  [error]="errors()?.dataNascimento"
+/>
+
+<div class="step-actions">
+  <app-base-button variant="outline" (click)="voltar()">Voltar</app-base-button>
+  <app-base-button variant="primary" (click)="continuar()">Continuar</app-base-button>
+</div>
