@@ -1,11 +1,10 @@
-import { Component, signal } from '@angular/core';
+import { Component } from '@angular/core';
+import { Registration } from './pages/registration/registration';
 
 @Component({
   selector: 'app-root',
-  imports: [],
-  templateUrl: './app.html',
-  styleUrl: './app.scss'
+  standalone: true,
+  imports: [Registration],
+  template: `<app-registration />`
 })
-export class App {
-  protected readonly title = signal('step-form-angular');
-}
+export class App {}

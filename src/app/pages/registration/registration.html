@@ -1,0 +1,7 @@
+<div class="registration-container">
+  <app-step-indicator [step]="step" [total]="4" />
+
+  <app-step1-welcome *ngIf="step === 1" (next)="nextStep()" />
+  <app-step2-pf *ngIf="step === 2 && tipoPessoa === 'pf'" (next)="nextStep()" />
+  <!-- Os outros passos virão a seguir -->
+</div>

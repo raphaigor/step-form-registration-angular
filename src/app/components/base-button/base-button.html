@@ -1,0 +1,11 @@
+<button
+  class="base-button"
+  [ngClass]="{
+    'btn-primary': variant === 'primary',
+    'btn-outline': variant === 'outline'
+  }"
+  [disabled]="disabled"
+  (click)="onClick.emit()"
+>
+  <ng-content></ng-content>
+</button>
